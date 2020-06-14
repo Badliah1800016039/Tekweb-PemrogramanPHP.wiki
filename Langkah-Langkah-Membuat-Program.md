@@ -31,4 +31,6 @@
 
 8. Setelah semua selesai buat repository baru pada github lalu upload atau push program yang telah dibuat
 
-![Capture8](https://user-images.githubusercontent.com/62325591/84585217-a56c6480-ae37-11ea-8656-589eec5d3300.PNG)
+![Capture9](https://user-images.githubusercontent.com/62325591/84585547-182b0f00-ae3b-11ea-8bf9-4b76f7eab641.PNG)
+
+![Capture10](https://user-images.githubusercontent.com/62325591/84585549-1a8d6900-ae3b-11ea-96e0-4f0281dcac6e.PNG)
