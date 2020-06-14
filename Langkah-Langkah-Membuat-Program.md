@@ -28,6 +28,7 @@
 
 ![Capture7](https://user-images.githubusercontent.com/62325591/84585216-a56c6480-ae37-11ea-82cb-9434dad551c4.PNG)
 
+![Capture8](https://user-images.githubusercontent.com/62325591/84585217-a56c6480-ae37-11ea-8656-589eec5d3300.PNG)
 
 7. lalu save seperti latihan 1
 8. Setelah semua selesai buat repository baru pada github lalu upload atau push program yang telah dibuat
